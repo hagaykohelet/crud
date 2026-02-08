@@ -7,14 +7,18 @@ app.use(cors())
 app.use(express.json())
 
 
-app.post("/post",(req, res)=>{
+app.post("/post", (req, res) => {
     const data = req.body
     console.log(data);
-    res.josn({msg:"hello from message"})
+    res.json({ msg: "hello from message" })
 })
 
 
+app.get("/data", (req, res) => {
+    res.json({msg: "success"})
+})
 
-app.listen(3000, ()=>{
+
+app.listen(3000, () => {
     console.log("server run....");
 })
